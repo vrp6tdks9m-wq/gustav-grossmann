@@ -3,6 +3,7 @@
   --main: #9a3b28;        /* осн. цвет */
   --gold: #d2a65e;        /* доп. цвет */
   --hover: #dda22b;       /* наведение */
+  --strip: #472317;       /* тёмная полоса */
   --beige: #eadcc5;       /* фон бежевый */
   --bg: #f7f0e4;          /* фон */
   --light: #fffaf0;       /* фон светлый */
@@ -86,8 +87,8 @@ b { font-weight: 500; }
 .hero-slogan { font: 400 var(--h2)/1.08 var(--title); color: var(--main); margin-top: 6px; }
 .hero-lead { color: var(--gray); max-width: 533px; margin-top: 22px; }
 .hero-buttons { display: flex; flex-wrap: wrap; gap: var(--gap); margin-top: 36px; }
-.btn-quiet { border-color: transparent; padding: 0 8px; }
-.hero-address { align-self: stretch; border-top: 1px solid var(--line); margin-top: 44px; padding-top: 24px; }
+.btn-quiet { border-color: transparent; padding: 0 8px; text-decoration: underline; text-underline-offset: 5px; }
+.hero-address { margin-top: 36px; }
 
 .slider { position: relative; overflow: hidden; background: var(--text); touch-action: pan-y; }
 .slide { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; opacity: 0; transition: opacity .6s ease-in-out; }
@@ -120,12 +121,13 @@ b { font-weight: 500; }
 @media (hover: hover) { .card:hover img, .gift:hover img { transform: scale(1.06); } }
 
 /* ===== история ===== */
+#history { border-top: clamp(44px, 4.8vw, 92px) solid var(--strip); padding-bottom: clamp(46px, 4.8vw, 92px); }
 .history { display: grid; grid-template-columns: 1fr 1fr; grid-template-rows: auto 1fr; column-gap: var(--gap); row-gap: 51px; }
 .history-photo { grid-column: 2; grid-row: 2; width: 100%; height: auto; aspect-ratio: 810 / 500; object-fit: cover; border-radius: 8px; }
 .history-text { grid-row: 2; align-self: center; max-width: 750px; padding-right: 20px; }
 .lead { font: 400 var(--h5)/1.35 var(--title); margin-bottom: 28px; }
-.years { display: grid; grid-template-columns: 1fr 1fr; gap: var(--gap); margin-top: 56px; }
-.year { border-top: 2px solid var(--main); padding-top: 18px; }
+/* полоса с датами на всю ширину */
+.years { display: grid; grid-template-columns: 1fr 1fr; gap: var(--gap); margin: 60px calc(var(--side) * -1) 0; padding: 20px var(--side) 24px; background: var(--beige); }
 .year b { display: block; font: 400 var(--h2)/1.08 var(--title); color: var(--main); margin-bottom: 10px; }
 
 /* ===== что попробовать ===== */
@@ -138,7 +140,7 @@ b { font-weight: 500; }
 /* ===== меню ===== */
 .menu { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--gap); margin-top: 51px; }
 .menu-block { background: var(--card); border-radius: 8px; padding: 26px 32px 30px; }
-.menu-block h3 { font-size: var(--h3); color: var(--gold); padding-bottom: 13px; border-bottom: 1px solid #6e5140; }
+.menu-block h3 { font-size: var(--h3); color: var(--gold); }
 .menu-block dl > div { display: flex; flex-wrap: wrap; align-items: baseline; column-gap: 14px; margin-top: 21px; }
 .menu-block dt, .price { font: 400 var(--h5)/1.08 var(--title); color: var(--light); }
 /* точки между названием и ценой */
@@ -158,6 +160,7 @@ b { font-weight: 500; }
 .gift b { margin-top: auto; padding-top: 8px; font: 400 var(--h4)/1.08 var(--title); color: var(--main); }
 
 /* ===== антиквариат ===== */
+@media (min-width: 861px) { #antiques .head-row p { display: none; } }
 .antiques { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--gap); margin-top: 51px; }
 .antiques-cards { display: contents; }
 .ask { display: flex; flex-direction: column; justify-content: center; align-items: flex-start; padding: 28px; border-radius: 8px; background: var(--main); color: var(--light); }
@@ -210,15 +213,14 @@ b { font-weight: 500; }
 /* ===== контакты ===== */
 .contacts { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--gap); }
 .sign { position: relative; padding: 48px 56px 46px; border-radius: 8px; background: var(--text); color: var(--light); }
-.sign::before { content: ""; position: absolute; inset: 14px; border: 1px solid var(--gold); border-radius: 4px; pointer-events: none; }
 .sign dl { margin: 36px 0 34px; display: grid; gap: 30px; }
 .sign dl > div { display: grid; grid-template-columns: 174px 1fr; gap: var(--gap); align-items: baseline; }
 .sign dt, .sign small { color: var(--on-dark); font-size: 18px; font-weight: 400; }
 .sign dd { font-size: 20px; line-height: 1.4; font-weight: 500; }
-.sign-links { border-top: 1px solid #6e5140; padding: 20px 0; display: flex; flex-wrap: wrap; gap: 0 32px; }
+.sign-links { padding: 20px 0; display: flex; flex-wrap: wrap; gap: 0 32px; }
 .sign-links a, .footer a { display: inline-block; padding: 10px 0; font-weight: 500; text-decoration: none; }
-.sign-links a { color: var(--gold); }
-.sign-links a:hover, .footer a:hover { text-decoration: underline; text-underline-offset: 5px; }
+.sign-links a { color: var(--gold); text-decoration: underline; text-underline-offset: 5px; }
+.footer a:hover { text-decoration: underline; text-underline-offset: 5px; }
 .map { position: relative; min-height: 300px; overflow: hidden; border: 1px solid var(--line); border-radius: 8px; }
 .map img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
 .map > a:first-child { position: absolute; inset: 0; }
@@ -294,6 +296,14 @@ dialog::backdrop { background: rgb(30 17 11 / .75); }
   .swipe .card-tall { aspect-ratio: 340 / 420; }
 }
 
+/* узкий планшет: чтобы шапка помещалась в строку */
+@media (max-width: 980px) {
+  :root { --side: 24px; }
+  .header { gap: 12px; }
+  .nav { gap: 11px; }
+  .header-btn { padding: 0 16px; }
+}
+
 /* ===== телефон ===== */
 @media (max-width: 860px) {
   :root { --header: 124px; --side: 16px; --h1: clamp(36px, 11.5vw, 52px); }
@@ -318,19 +328,20 @@ dialog::backdrop { background: rgb(30 17 11 / .75); }
   .hero-buttons .btn-main { grid-column: 1 / -1; }
   .btn { min-height: 56px; }
   .btn-line { min-height: 52px; }
-  .btn-quiet { border-color: var(--text); }
+  .btn-quiet { border-color: var(--text); text-decoration: none; }
   .header-btn { min-height: 48px; }
-  .hero-address { border: 0; margin-top: 20px; padding: 0; }
+  .hero-address { margin-top: 20px; }
 
   .grid3, .menu, .gallery, .forms, .antiques { margin-top: 20px; }
   .head-row { grid-template-columns: 1fr; gap: 10px; }
 
+  #history { border-top: 0; }
   .history { display: block; }
   .history-photo { margin: 20px 0 24px; aspect-ratio: 408 / 260; }
   .history-text { padding: 0; }
   .lead { margin-bottom: 14px; }
-  .years { grid-template-columns: 1fr; gap: 16px; margin-top: 24px; }
-  .year { display: grid; grid-template-columns: 92px 1fr; gap: 16px; border-top: 1px solid var(--line); padding-top: 14px; }
+  .years { grid-template-columns: 1fr; gap: 36px; margin-top: 24px; padding-block: 20px; }
+  .year { display: grid; grid-template-columns: 84px 1fr; gap: 16px; }
   .year b { margin: 0; }
 
   .try { gap: 20px; }
@@ -341,7 +352,6 @@ dialog::backdrop { background: rgb(30 17 11 / .75); }
 
   .menu { grid-template-columns: 1fr; gap: 12px; }
   .menu-block { padding: 20px 20px 22px; }
-  .menu-block h3 { padding-bottom: 11px; }
   .menu-block dl > div { margin-top: 18px; }
   .menu-block dt::after { display: none; }
   .menu-block dd:last-child { margin-top: 4px; }
@@ -368,7 +378,6 @@ dialog::backdrop { background: rgb(30 17 11 / .75); }
 
   .contacts { grid-template-columns: 1fr; gap: 16px; }
   .sign { padding: 28px 24px; }
-  .sign::before { inset: 8px; }
   .sign dl { margin: 21px 0 18px; gap: 14px; }
   .sign dl > div { display: block; }
   .sign dt, .sign small { font-size: 16px; }
