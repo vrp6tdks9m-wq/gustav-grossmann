@@ -1,0 +1,394 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Gustav Grossmann: кафетерий и лавка в Калининграде</title>
+  <meta name="description" content="Кофе из старинной чашки, запечённый кёнигсбергский марципан и вещи с историей. Калининград, Красная улица, 11.">
+  <!-- учебный проект: не показывать в поиске -->
+  <meta name="robots" content="noindex">
+  <meta name="theme-color" content="#f7f0e4">
+  <link rel="icon" href="img/cup.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&family=Oranienbaum&display=swap">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body id="top">
+
+<!-- иконки -->
+<svg class="sprite" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+  <symbol id="i-star" viewBox="0 0 48 48"><path d="M23.9968 34.5504L15.6968 39.5504C15.3301 39.7837 14.9468 39.8837 14.5468 39.8504C14.1468 39.8171 13.7968 39.6837 13.4968 39.4504C13.1968 39.2171 12.9634 38.9257 12.7968 38.5764C12.6301 38.2271 12.5968 37.8351 12.6968 37.4004L14.8968 27.9504L7.54675 21.6004C7.21342 21.3004 7.00542 20.9584 6.92275 20.5744C6.84008 20.1904 6.86475 19.8157 6.99675 19.4504C7.12875 19.0851 7.32875 18.7851 7.59675 18.5504C7.86475 18.3157 8.23142 18.1657 8.69675 18.1004L18.3968 17.2504L22.1468 8.35039C22.3134 7.95039 22.5721 7.65039 22.9228 7.45039C23.2734 7.25039 23.6314 7.15039 23.9968 7.15039C24.3621 7.15039 24.7201 7.25039 25.0708 7.45039C25.4214 7.65039 25.6801 7.95039 25.8468 8.35039L29.5968 17.2504L39.2967 18.1004C39.7634 18.1671 40.1301 18.3171 40.3968 18.5504C40.6634 18.7837 40.8634 19.0837 40.9967 19.4504C41.1301 19.8171 41.1554 20.1924 41.0728 20.5764C40.9901 20.9604 40.7814 21.3017 40.4468 21.6004L33.0968 27.9504L35.2968 37.4004C35.3968 37.8337 35.3634 38.2257 35.1968 38.5764C35.0301 38.9271 34.7968 39.2184 34.4968 39.4504C34.1968 39.6824 33.8468 39.8157 33.4468 39.8504C33.0468 39.8851 32.6634 39.7851 32.2968 39.5504L23.9968 34.5504Z" fill="currentColor"/></symbol>
+  <symbol id="i-cup" viewBox="0 0 48 48"><path d="M10 42C9.43334 42 8.95867 41.808 8.57601 41.424C8.19334 41.04 8.00134 40.5653 8.00001 40C7.99867 39.4347 8.19067 38.96 8.57601 38.576C8.96134 38.192 9.43601 38 10 38H38C38.5667 38 39.042 38.192 39.426 38.576C39.81 38.96 40.0013 39.4347 40 40C39.9987 40.5653 39.8067 41.0407 39.424 41.426C39.0413 41.8113 38.5667 42.0027 38 42H10ZM16 34C13.8 34 11.9167 33.2167 10.35 31.65C8.78334 30.0833 8.00001 28.2 8.00001 26V10C8.00001 8.9 8.39201 7.95867 9.17601 7.176C9.96001 6.39333 10.9013 6.00133 12 6H40C41.1 6 42.042 6.392 42.826 7.176C43.61 7.96 44.0013 8.90133 44 10V16C44 17.1 43.6087 18.042 42.826 18.826C42.0433 19.61 41.1013 20.0013 40 20H36V26C36 28.2 35.2167 30.0833 33.65 31.65C32.0833 33.2167 30.2 34 28 34H16ZM36 16H40V10H36V16Z" fill="currentColor"/></symbol>
+  <symbol id="i-pin" viewBox="0 0 48 48"><path d="M22.6 42.4C22.1333 42.2333 21.7167 41.9833 21.35 41.65C19.1833 39.65 17.2667 37.7 15.6 35.8C13.9333 33.9 12.542 32.0587 11.426 30.276C10.31 28.4933 9.46 26.7767 8.876 25.126C8.292 23.4753 8 21.9 8 20.4C8 15.4 9.60867 11.4167 12.826 8.45C16.0433 5.48333 19.768 4 24 4C28.232 4 31.9573 5.48333 35.176 8.45C38.3947 11.4167 40.0027 15.4 40 20.4C40 21.9 39.7087 23.4753 39.126 25.126C38.5433 26.7767 37.6933 28.4933 36.576 30.276C35.4587 32.0587 34.0667 33.9 32.4 35.8C30.7333 37.7 28.8167 39.65 26.65 41.65C26.2833 41.9833 25.8667 42.2333 25.4 42.4C24.9333 42.5667 24.4667 42.65 24 42.65C23.5333 42.65 23.0667 42.5667 22.6 42.4ZM26.826 22.826C27.6087 22.042 28 21.1 28 20C28 18.9 27.6087 17.9587 26.826 17.176C26.0433 16.3933 25.1013 16.0013 24 16C22.8987 15.9987 21.9573 16.3907 21.176 17.176C20.3947 17.9613 20.0027 18.9027 20 20C19.9973 21.0973 20.3893 22.0393 21.176 22.826C21.9627 23.6127 22.904 24.004 24 24C25.096 23.996 26.038 23.6047 26.826 22.826Z" fill="currentColor"/></symbol>
+  <symbol id="i-close" viewBox="0 0 48 48"><path d="M24.0016 26.7996L14.2016 36.5996C13.8349 36.9663 13.3682 37.1496 12.8016 37.1496C12.2349 37.1496 11.7682 36.9663 11.4016 36.5996C11.0349 36.2329 10.8516 35.7663 10.8516 35.1996C10.8516 34.6329 11.0349 34.1663 11.4016 33.7996L21.2016 23.9996L11.4016 14.1996C11.0349 13.8329 10.8516 13.3663 10.8516 12.7996C10.8516 12.2329 11.0349 11.7663 11.4016 11.3996C11.7682 11.0329 12.2349 10.8496 12.8016 10.8496C13.3682 10.8496 13.8349 11.0329 14.2016 11.3996L24.0016 21.1996L33.8016 11.3996C34.1682 11.0329 34.6349 10.8496 35.2016 10.8496C35.7682 10.8496 36.2349 11.0329 36.6016 11.3996C36.9682 11.7663 37.1516 12.2329 37.1516 12.7996C37.1516 13.3663 36.9682 13.8329 36.6016 14.1996L26.8016 23.9996L36.6016 33.7996C36.9682 34.1663 37.1516 34.6329 37.1516 35.1996C37.1516 35.7663 36.9682 36.2329 36.6016 36.5996C36.2349 36.9663 35.7682 37.1496 35.2016 37.1496C34.6349 37.1496 34.1682 36.9663 33.8016 36.5996L24.0016 26.7996Z" fill="currentColor"/></symbol>
+  <symbol id="i-down" viewBox="0 0 48 48"><path d="M23.2516 29.8256C23.0182 29.7416 22.8016 29.5996 22.6016 29.3996L13.4016 20.1996C13.0349 19.8329 12.8516 19.3663 12.8516 18.7996C12.8516 18.2329 13.0349 17.7663 13.4016 17.3996C13.7682 17.0329 14.2349 16.8496 14.8016 16.8496C15.3682 16.8496 15.8349 17.0329 16.2016 17.3996L24.0016 25.1996L31.8016 17.3996C32.1682 17.0329 32.6349 16.8496 33.2016 16.8496C33.7682 16.8496 34.2349 17.0329 34.6016 17.3996C34.9682 17.7663 35.1516 18.2329 35.1516 18.7996C35.1516 19.3663 34.9682 19.8329 34.6016 20.1996L25.4016 29.3996C25.2016 29.5996 24.9849 29.7416 24.7516 29.8256C24.5182 29.9096 24.2682 29.9509 24.0016 29.9496C23.7349 29.9483 23.4849 29.9069 23.2516 29.8256Z" fill="currentColor"/></symbol>
+  <symbol id="i-up" viewBox="0 0 48 48"><path d="M21.9974 15.6496L12.1974 25.4496C11.7974 25.8496 11.3307 26.0416 10.7974 26.0256C10.2641 26.0096 9.79739 25.801 9.39739 25.3996C9.03072 24.9996 8.83872 24.533 8.82139 23.9996C8.80406 23.4663 8.99605 22.9996 9.39739 22.5996L22.5974 9.39964C22.7974 9.19964 23.0141 9.05831 23.2474 8.97564C23.4807 8.89297 23.7307 8.85097 23.9974 8.84964C24.2641 8.84831 24.5141 8.89031 24.7474 8.97564C24.9807 9.06097 25.1974 9.20231 25.3974 9.39964L38.5974 22.5996C38.9641 22.9663 39.1474 23.425 39.1474 23.9756C39.1474 24.5263 38.9641 25.001 38.5974 25.3996C38.1974 25.7996 37.7227 25.9996 37.1734 25.9996C36.6241 25.9996 36.1487 25.7996 35.7474 25.3996L25.9974 15.6496V37.9996C25.9974 38.5663 25.8054 39.0416 25.4214 39.4256C25.0374 39.8096 24.5627 40.001 23.9974 39.9996C23.4321 39.9983 22.9574 39.8063 22.5734 39.4236C22.1894 39.041 21.9974 38.5663 21.9974 37.9996V15.6496Z" fill="currentColor"/></symbol>
+  <symbol id="i-prev" viewBox="0 0 48 48"><path d="M21.6016 23.9996L29.4016 31.7996C29.7683 32.1663 29.9516 32.6329 29.9516 33.1996C29.9516 33.7663 29.7683 34.2329 29.4016 34.5996C29.0349 34.9663 28.5683 35.1496 28.0016 35.1496C27.4349 35.1496 26.9683 34.9663 26.6016 34.5996L17.4016 25.3996C17.2016 25.1996 17.0603 24.9829 16.9776 24.7496C16.8949 24.5163 16.8529 24.2663 16.8516 23.9996C16.8503 23.7329 16.8923 23.4829 16.9776 23.2496C17.0629 23.0163 17.2043 22.7996 17.4016 22.5996L26.6016 13.3996C26.9683 13.0329 27.4349 12.8496 28.0016 12.8496C28.5683 12.8496 29.0349 13.0329 29.4016 13.3996C29.7683 13.7663 29.9516 14.2329 29.9516 14.7996C29.9516 15.3663 29.7683 15.8329 29.4016 16.1996L21.6016 23.9996Z" fill="currentColor"/></symbol>
+  <symbol id="i-next" viewBox="0 0 48 48"><path d="M25.2016 23.9996L17.4016 16.1996C17.0349 15.8329 16.8516 15.3663 16.8516 14.7996C16.8516 14.2329 17.0349 13.7663 17.4016 13.3996C17.7682 13.0329 18.2349 12.8496 18.8016 12.8496C19.3682 12.8496 19.8349 13.0329 20.2016 13.3996L29.4016 22.5996C29.6016 22.7996 29.7436 23.0163 29.8276 23.2496C29.9116 23.4829 29.9529 23.7329 29.9516 23.9996C29.9502 24.2663 29.9089 24.5163 29.8276 24.7496C29.7462 24.9829 29.6042 25.1996 29.4016 25.3996L20.2016 34.5996C19.8349 34.9663 19.3682 35.1496 18.8016 35.1496C18.2349 35.1496 17.7682 34.9663 17.4016 34.5996C17.0349 34.2329 16.8516 33.7663 16.8516 33.1996C16.8516 32.6329 17.0349 32.1663 17.4016 31.7996L25.2016 23.9996Z" fill="currentColor"/></symbol>
+  <symbol id="i-stars" viewBox="0 0 138 26"><use href="#i-star" x="0" width="26" height="26"/><use href="#i-star" x="28" width="26" height="26"/><use href="#i-star" x="56" width="26" height="26"/><use href="#i-star" x="84" width="26" height="26"/><use href="#i-star" x="112" width="26" height="26"/></symbol>
+</svg>
+
+<!-- шапка -->
+<header class="header">
+  <a class="logo" href="#top"><img src="img/logo-dark.svg" width="131" height="60" alt="Gustav Grossmann, наверх"></a>
+  <nav class="nav" aria-label="Разделы страницы">
+    <a href="#history">История</a>
+    <a href="#menu">Меню</a>
+    <a href="#gifts">Подарки</a>
+    <a href="#antiques">Антиквариат</a>
+    <a href="#reviews">Отзывы</a>
+    <a href="#contacts">Контакты</a>
+  </nav>
+  <a class="btn btn-main header-btn" href="#booking">Забронировать</a>
+</header>
+
+<main>
+
+  <!-- первый экран -->
+  <section class="hero">
+    <div class="hero-text">
+      <p class="hero-top">Кафетерий и лавка в Калининграде</p>
+      <h1>Gustav Grossmann</h1>
+      <p class="hero-slogan">С 1912 года</p>
+      <p class="hero-lead">Кофе из старинной чашки, запечённый кёнигсбергский марципан и вещи с историей. Почти всё, что вы видите вокруг, можно купить.</p>
+      <div class="hero-buttons">
+        <a class="btn btn-main" href="#booking">Забронировать столик</a>
+        <a class="btn btn-line" href="#menu">Меню</a>
+        <a class="btn btn-line btn-quiet" href="#contacts">Как нас найти</a>
+      </div>
+      <p class="hero-address">Калининград, Красная улица, 11<br>Часы работы уточняются</p>
+    </div>
+    <div class="slider" id="slider" role="group" aria-label="Фотографии кафе">
+      <img class="slide is-on" src="img/slide-1.jpg" alt="Зал со старинной мебелью и красным диваном">
+      <img class="slide" src="img/slide-2.jpg" alt="Кофемашина Faema и витрина с конфетами" loading="lazy">
+      <img class="slide" src="img/slide-3.jpg" alt="Столик у окна с видом на зелень" loading="lazy">
+      <img class="slide" src="img/slide-4.jpg" alt="Бариста за стойкой, на прилавке печенье и чашки" loading="lazy">
+      <div class="cups">
+        <button type="button" class="is-on" aria-label="Фото 1"><svg><use href="#i-cup"/></svg></button>
+        <button type="button" aria-label="Фото 2"><svg><use href="#i-cup"/></svg></button>
+        <button type="button" aria-label="Фото 3"><svg><use href="#i-cup"/></svg></button>
+        <button type="button" aria-label="Фото 4"><svg><use href="#i-cup"/></svg></button>
+      </div>
+    </div>
+  </section>
+
+  <!-- история -->
+  <section class="section light" id="history">
+    <div class="history">
+      <h2>История лавки</h2>
+      <img class="history-photo" src="img/history.jpg" width="1620" height="1000" alt="Полки лавки с банками и пакетами кофе" loading="lazy">
+      <div class="history-text">
+        <p class="lead">В 1912 году купец Густав Гроссманн открыл на Шрёттерштрассе, 11, бакалейную лавку. Здесь продавали кофе, какао, шоколад и другие колониальные товары.</p>
+        <p class="gray">Потом лавки не стало. В этом же помещении работало фотоателье, за ним магазин и аптека. Они сменяли друг друга до 2019 года.</p>
+      </div>
+    </div>
+    <div class="years">
+      <div class="year"><b>1912</b><p>Густав Гроссманн открывает бакалейную лавку.</p></div>
+      <div class="year"><b>2019</b><p>Лавку воссоздали: теперь здесь музейный магазин и кафетерий.</p></div>
+    </div>
+  </section>
+
+  <!-- причины -->
+  <section class="section beige" id="reasons">
+    <h2>Три причины зайти</h2>
+    <div class="grid3 swipe" tabindex="0" role="group" aria-label="Три причины зайти">
+      <article class="card card-tall">
+        <img src="img/why-marzipan.jpg" alt="Коробка с запечённым марципаном" loading="lazy">
+        <div class="card-text"><h3>Марципан по старинному рецепту</h3><p>Миндаль, сахар и розовая вода. Лепим вручную и запекаем до карамельной корочки.</p></div>
+      </article>
+      <article class="card card-tall">
+        <img src="img/why-cake.jpg" alt="Кусочек торта «Луиза» на блюдце" loading="lazy">
+        <div class="card-text"><h3>Торт «Луиза» по записи 1914 года</h3><p>Рецепт из кёнигсбергской кулинарной книги: ванильный крем и малиновое конфи.</p></div>
+      </article>
+      <article class="card card-tall">
+        <img src="img/why-interior.jpg" alt="Тёмные деревянные полки и столик с цветами" loading="lazy">
+        <div class="card-text"><h3>Интерьер столетней лавки</h3><p>Тёмное дерево, жестяные банки, старый фарфор. Садитесь, трогайте, рассматривайте.</p></div>
+      </article>
+    </div>
+  </section>
+
+  <!-- что попробовать -->
+  <section class="section" id="try">
+    <div class="try">
+      <div class="try-head">
+        <h2>Что попробовать</h2>
+        <p class="gray">Четыре вещи, ради которых к нам возвращаются. Подаём в старинном фарфоре.</p>
+      </div>
+      <div class="try-cards">
+        <article class="card">
+          <img src="img/food-marzipan.jpg" alt="Кёнигсбергский марципан на тарелке" loading="lazy">
+          <div class="card-text"><h3>Кёнигсбергский марципан</h3><p>Запечённый, с джемом или орехом</p><b>150 ₽</b></div>
+        </article>
+        <article class="card">
+          <img src="img/food-luisa.jpg" alt="Торт «Луиза» и чай" loading="lazy">
+          <div class="card-text"><h3>Торт «Луиза»</h3><p>Ванильный крем и малиновое конфи</p><b>350 ₽</b></div>
+        </article>
+        <article class="card">
+          <img src="img/food-coffee.jpg" alt="Кофемашина Faema E61" loading="lazy">
+          <div class="card-text"><h3>Кофе на Faema E61</h3><p>Кофемашина образца 1961 года</p><b>от 180 ₽</b></div>
+        </article>
+        <article class="card">
+          <img src="img/food-cocoa.jpg" alt="Фарфоровый кофейник и чашка" loading="lazy">
+          <div class="card-text"><h3>Какао</h3><p>Густое, на молоке, в фарфоровой чашке</p><b>260 ₽</b></div>
+        </article>
+      </div>
+      <a class="btn btn-line try-btn" href="#menu">Смотреть всё меню</a>
+    </div>
+  </section>
+
+  <!-- меню -->
+  <section class="section dark" id="menu">
+    <div class="head-row">
+      <h2>Меню</h2>
+      <p>Все десерты готовим и на заказ.<br>Позвоните или оставьте заявку на сайте.</p>
+    </div>
+    <div class="menu">
+      <div class="menu-block">
+        <h3>Марципан</h3>
+        <dl>
+          <div><dt>Кёнигсбергский марципан</dt><dd class="price">150 ₽</dd><dd>Миндаль, сахар, розовая вода, запечённая корочка</dd></div>
+          <div><dt>Марципан запечённый, плитка</dt><dd class="price">600 ₽</dd><dd>В фирменной коробке, удобно везти домой</dd></div>
+          <div><dt>Марципан в тёмном шоколаде</dt><dd class="price">600 ₽</dd><dd>Плитка с горьковатым вкусом</dd></div>
+        </dl>
+      </div>
+      <div class="menu-block">
+        <h3>Десерты</h3>
+        <dl>
+          <div><dt>Торт «Луиза»</dt><dd class="price">350 ₽</dd><dd>Песочная основа, ванильный крем, малиновое конфи</dd></div>
+          <div><dt>Миндальный торт</dt><dd class="price">340 ₽</dd><dd>Рецепт 1878 года, прослойка из марципана</dd></div>
+          <div><dt>Торт «Эстерхази»</dt><dd class="price">340 ₽</dd><dd>Ореховые коржи, крем, миндальные лепестки</dd></div>
+        </dl>
+      </div>
+      <div class="menu-block">
+        <h3>Кофе и какао</h3>
+        <dl>
+          <div><dt>Эспрессо</dt><dd class="price">180 ₽</dd><dd>Сварен на Faema E61</dd></div>
+          <div><dt>Капучино</dt><dd class="price">240 ₽</dd><dd>С плотной молочной пеной</dd></div>
+          <div><dt>Какао по-старинному</dt><dd class="price">260 ₽</dd><dd>На молоке, подаём в фарфоре</dd></div>
+        </dl>
+      </div>
+      <div class="menu-block">
+        <h3>Подарочные наборы</h3>
+        <dl>
+          <div><dt>«Привет из Кёнигсберга»</dt><dd class="price">1 200 ₽</dd><dd>Плитка марципана, шоколад и открытка</dd></div>
+          <div><dt>«Два шоколада»</dt><dd class="price">1 000 ₽</dd><dd>Молочный и тёмный шоколад Gustav Grossmann</dd></div>
+          <div><dt>«Сладкое чтение»</dt><dd class="price">1 300 ₽</dd><dd>Книга о марципане и плитка марципана</dd></div>
+        </dl>
+      </div>
+    </div>
+  </section>
+
+  <!-- сувениры -->
+  <section class="section light" id="gifts">
+    <div class="gifts-wrap">
+      <h2>Сувениры и подарки</h2>
+      <div class="gifts">
+        <article class="gift">
+          <div class="gift-photo"><img src="img/gift-chocolate.jpg" alt="Плитка шоколада в старинной обёртке" loading="lazy"></div>
+          <div class="gift-text"><h3>Шоколад Gustav Grossmann</h3><p>Молочный или тёмный, в обёртке начала XX века</p><b>500 ₽</b></div>
+        </article>
+        <article class="gift">
+          <div class="gift-photo"><img src="img/gift-magnets.jpg" alt="Рисунок кирпичной кладки" loading="lazy"></div>
+          <div class="gift-text"><h3>Магниты из кирпича</h3><p>Из настоящего кёнигсбергского кирпича</p><b>300 ₽</b></div>
+        </article>
+        <article class="gift">
+          <div class="gift-photo"><img src="img/gift-book.jpg" alt="Раскрытая книга на столе" loading="lazy"></div>
+          <div class="gift-text"><h3>Книга «Путь марципана в Пруссию»</h3><p>История главного лакомства города</p><b>700 ₽</b></div>
+        </article>
+        <article class="gift">
+          <div class="gift-photo"><img src="img/gift-postcards.jpg" alt="Открытка с кухонной утварью" loading="lazy"></div>
+          <div class="gift-text"><h3>Открытки</h3><p>Подпишите за столиком, отправим по всему миру</p><b>100 ₽</b></div>
+        </article>
+      </div>
+      <a class="btn btn-main gifts-btn" href="#order">Заказать подарок</a>
+    </div>
+  </section>
+
+  <!-- антиквариат -->
+  <section class="section beige" id="antiques">
+    <div class="head-row head-row-3">
+      <h2>Антикварная лавка</h2>
+      <p class="gray">Больше тысячи предметов на витринах. Даже кресло, в котором вы сидите, можно купить.</p>
+    </div>
+    <div class="antiques">
+      <div class="antiques-cards swipe" tabindex="0" role="group" aria-label="Вещи, которые можно купить">
+        <article class="card"><img src="img/antique-sofa.jpg" alt="Красный диван с резным деревом" loading="lazy"><span class="tag">Можно купить</span><div class="card-text"><h3>Диван</h3><b>70 000 ₽</b></div></article>
+        <article class="card"><img src="img/antique-grinder.jpg" alt="Старая ручная кофемолка" loading="lazy"><span class="tag">Можно купить</span><div class="card-text"><h3>Кофемолка</h3><b>5 000 ₽</b></div></article>
+        <article class="card"><img src="img/antique-mugs.jpg" alt="Керамические пивные кружки с крышками" loading="lazy"><span class="tag">Можно купить</span><div class="card-text"><h3>Пивные кружки</h3><b>4 000 – 25 000 ₽</b></div></article>
+        <article class="card"><img src="img/antique-glasses.jpg" alt="Бокалы из цветного хрусталя" loading="lazy"><span class="tag">Можно купить</span><div class="card-text"><h3>Бокалы цветного стекла</h3><b>2 000 – 5 000 ₽</b></div></article>
+        <article class="card"><img src="img/antique-prints.jpg" alt="Старые цветные картинки с растениями" loading="lazy"><span class="tag">Можно купить</span><div class="card-text"><h3>Хромолитографии</h3><b>3 500 ₽</b></div></article>
+      </div>
+      <div class="ask">
+        <h3>Ищете что-то своё?</h3>
+        <p>Напишите, что нужно. Посмотрим на полках и ответим.</p>
+        <a class="btn btn-light" href="#contacts">Спросить о вещи</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- галерея -->
+  <section class="section" id="gallery">
+    <h2>Галерея</h2>
+    <div class="gallery" data-photos>
+      <button type="button" data-big="img/gallery-1-big.jpg"><img src="img/gallery-1.jpg" alt="Бариста накрывает прилавок с выпечкой" loading="lazy"></button>
+      <button type="button" data-big="img/gallery-2-big.jpg"><img src="img/gallery-2.jpg" alt="Разноцветные конфеты ручной работы" loading="lazy"></button>
+      <button type="button" data-big="img/gallery-3-big.jpg"><img src="img/gallery-3.jpg" alt="Кофемашина и витрина с конфетами" loading="lazy"></button>
+      <button type="button" data-big="img/gallery-4-big.jpg"><img src="img/gallery-4.jpg" alt="Печенье-сердечки и конфеты на блюде" loading="lazy"></button>
+      <button type="button" data-big="img/gallery-5-big.jpg"><img src="img/gallery-5.jpg" alt="Столик у окна" loading="lazy"></button>
+      <button type="button" data-big="img/gallery-6-big.jpg"><img src="img/gallery-6.jpg" alt="Бариста взбивает молоко" loading="lazy"></button>
+    </div>
+    <p class="source gray">Фото: музей «Альтес Хаус», <a href="https://alteshaus.ru/" target="_blank" rel="noopener">alteshaus.ru</a></p>
+  </section>
+
+  <!-- отзывы -->
+  <section class="section light" id="reviews">
+    <h2>Что говорят гости</h2>
+    <div class="grid3 swipe" tabindex="0" role="group" aria-label="Отзывы гостей">
+      <article class="review">
+        <div class="review-who"><span class="review-face" aria-hidden="true">О</span><div><h3>Олег</h3><p>турист из Екатеринбурга</p></div></div>
+        <svg class="stars" role="img" aria-label="Оценка 5 из 5"><use href="#i-stars"/></svg>
+        <p class="review-text">Зашли погреться на десять минут, а просидели два часа. Марципан тёплый, кофе в старинной чашке. Чашку в итоге увезли с собой.</p>
+        <div class="review-photos" data-photos>
+          <button type="button" data-big="img/review-1-big.jpg"><img src="img/review-1.jpg" alt="Кусочек торта и чай" loading="lazy"></button>
+          <button type="button" data-big="img/review-2-big.jpg"><img src="img/review-2.jpg" alt="Тарелка с марципаном" loading="lazy"></button>
+          <button type="button" data-big="img/review-3-big.jpg"><img src="img/review-3.jpg" alt="Столик у окна" loading="lazy"></button>
+        </div>
+      </article>
+      <article class="review">
+        <div class="review-who"><span class="review-face" aria-hidden="true">М</span><div><h3>Марина</h3><p>живёт в Калининграде</p></div></div>
+        <svg class="stars" role="img" aria-label="Оценка 5 из 5"><use href="#i-stars"/></svg>
+        <p class="review-text">Беру здесь подарки друзьям в другие города. Обычно это плитка марципана и открытка, её подписываю тут же за столиком.</p>
+        <div class="review-photos" data-photos>
+          <button type="button" data-big="img/review-4-big.jpg"><img src="img/review-4.jpg" alt="Плитка марципана в коробке" loading="lazy"></button>
+          <button type="button" data-big="img/review-5-big.jpg"><img src="img/review-5.jpg" alt="Открытка с кухонной утварью" loading="lazy"></button>
+          <button type="button" data-big="img/review-6-big.jpg"><img src="img/review-6.jpg" alt="Плитка шоколада" loading="lazy"></button>
+        </div>
+      </article>
+      <article class="review">
+        <div class="review-who"><span class="review-face" aria-hidden="true">В</span><div><h3>Вера</h3><p>собирает фарфор</p></div></div>
+        <svg class="stars" role="img" aria-label="Оценка 5 из 5"><use href="#i-stars"/></svg>
+        <p class="review-text">Искала старую кофемолку, а нашла целую лавку. Про каждую вещь рассказали, откуда она. Посидела с чаем и «Луизой».</p>
+        <div class="review-photos" data-photos>
+          <button type="button" data-big="img/review-7-big.jpg"><img src="img/review-7.jpg" alt="Старинные кружки на полке" loading="lazy"></button>
+          <button type="button" data-big="img/review-8-big.jpg"><img src="img/review-8.jpg" alt="Старая кофемолка" loading="lazy"></button>
+          <button type="button" data-big="img/review-9-big.jpg"><img src="img/review-9.jpg" alt="Кусочек торта «Луиза»" loading="lazy"></button>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- формы -->
+  <section class="section beige" id="forms">
+    <h2>Забронируйте столик или закажите марципан</h2>
+    <div class="forms">
+
+      <form class="form" id="booking" novalidate data-ok-title="Спасибо, заявка принята" data-ok-text="Мы скоро перезвоним и подтвердим бронь столика.">
+        <h3>Столик</h3>
+        <div class="fields">
+          <label class="f3">Имя<input name="name" type="text" autocomplete="name" placeholder="Как к вам обращаться" required></label>
+          <label class="f3">Телефон<input name="phone" type="tel" autocomplete="tel" placeholder="+7 (___) ___-__-__" required></label>
+          <label class="f2 half">Дата<input name="date" type="date" required></label>
+          <label class="f2 half">Время<input name="time" type="time" required></label>
+          <label class="f2">Число гостей<input name="guests" type="number" inputmode="numeric" min="1" max="20" value="2" required></label>
+          <label class="f6">Комментарий<textarea name="comment" placeholder="Например: столик у окна"></textarea></label>
+        </div>
+        <p class="form-note" aria-live="polite">Обязательные поля: имя, телефон, дата, время и число гостей.</p>
+        <button class="btn btn-main" type="submit">Забронировать столик</button>
+        <p class="form-after">Мы перезвоним и подтвердим бронь.</p>
+      </form>
+
+      <form class="form" id="order" novalidate data-ok-title="Спасибо, заказ принят" data-ok-text="Мы скоро перезвоним и подтвердим заказ марципана.">
+        <h3>Марципан на заказ</h3>
+        <div class="fields">
+          <label class="f3 f-set">Набор
+            <span class="select"><select name="set">
+              <option>«Привет из Кёнигсберга», 1 200 ₽</option>
+              <option>«Два шоколада», 1 000 ₽</option>
+              <option>«Сладкое чтение», 1 300 ₽</option>
+            </select><svg><use href="#i-down"/></svg></span>
+          </label>
+          <label class="f3 f-count">Количество<input name="count" type="number" inputmode="numeric" min="1" max="50" value="1" required></label>
+          <label class="f3">Имя<input name="name" type="text" autocomplete="name" placeholder="Как к вам обращаться" required></label>
+          <label class="f3">Телефон<input name="phone" type="tel" autocomplete="tel" placeholder="+7 (___) ___-__-__" required></label>
+          <fieldset class="f6">
+            <legend>Способ получения</legend>
+            <div class="ways">
+              <label class="way"><input type="radio" name="way" value="Заберу сам" checked>Заберу сам</label>
+              <label class="way"><input type="radio" name="way" value="Доставка">Доставка</label>
+            </div>
+            <p class="gray">Условия доставки уточняются в заведении.</p>
+          </fieldset>
+        </div>
+        <p class="form-note" aria-live="polite">Обязательные поля: количество, имя и телефон.</p>
+        <button class="btn btn-dark" type="submit">Заказать марципан</button>
+        <p class="form-after">Мы перезвоним и подтвердим заказ.</p>
+      </form>
+
+    </div>
+  </section>
+
+  <!-- контакты -->
+  <section class="section" id="contacts">
+    <div class="contacts">
+      <div class="sign">
+        <h2>Как нас найти</h2>
+        <dl>
+          <div><dt>Адрес</dt><dd>Калининград, Красная улица, 11</dd></div>
+          <div><dt>Телефон</dt><dd>+7 (4012) 33-50-60 <small>(уточняется)</small></dd></div>
+          <div><dt>Часы работы</dt><dd>Уточняются в заведении</dd></div>
+          <div><dt>Ориентир</dt><dd>Дом музея-квартиры «Альтес Хаус»</dd></div>
+          <div><dt>Парковка</dt><dd>Уточняется в заведении</dd></div>
+        </dl>
+        <p class="sign-links">
+          <a href="https://t.me/muzei_alteshaus" target="_blank" rel="noopener">Telegram</a>
+          <a href="https://vk.com/club75964367" target="_blank" rel="noopener">ВКонтакте</a>
+          <a href="https://alteshaus.ru/" target="_blank" rel="noopener">Сайт музея</a>
+        </p>
+        <a class="btn btn-main" href="https://yandex.ru/maps/?text=%D0%9A%D0%B0%D0%BB%D0%B8%D0%BD%D0%B8%D0%BD%D0%B3%D1%80%D0%B0%D0%B4%2C%20%D0%9A%D1%80%D0%B0%D1%81%D0%BD%D0%B0%D1%8F%20%D1%83%D0%BB%D0%B8%D1%86%D0%B0%2C%2011" target="_blank" rel="noopener">Построить маршрут</a>
+      </div>
+      <div class="map">
+        <a href="https://yandex.ru/maps/?text=%D0%9A%D0%B0%D0%BB%D0%B8%D0%BD%D0%B8%D0%BD%D0%B3%D1%80%D0%B0%D0%B4%2C%20%D0%9A%D1%80%D0%B0%D1%81%D0%BD%D0%B0%D1%8F%20%D1%83%D0%BB%D0%B8%D1%86%D0%B0%2C%2011" target="_blank" rel="noopener" aria-label="Открыть карту: Калининград, Красная улица, 11">
+          <img src="img/map.jpg" alt="Карта: Красная улица, 11" loading="lazy">
+          <svg class="pin"><use href="#i-pin"/></svg>
+        </a>
+        <a class="map-source" href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">© участники OpenStreetMap</a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<!-- подвал -->
+<footer class="footer">
+  <div>
+    <img src="img/logo-light.svg" width="170" height="78" alt="Gustav Grossmann">
+    <p>© 2026. Учебный проект</p>
+  </div>
+  <p class="footer-links">
+    <a href="https://t.me/muzei_alteshaus" target="_blank" rel="noopener">Telegram</a>
+    <a href="https://vk.com/club75964367" target="_blank" rel="noopener">ВКонтакте</a>
+    <a href="https://alteshaus.ru/" target="_blank" rel="noopener">Сайт музея</a>
+  </p>
+  <a class="to-top" href="#top">Наверх <svg><use href="#i-up"/></svg></a>
+</footer>
+
+<!-- окно «Спасибо» -->
+<dialog class="ok" id="ok" aria-labelledby="ok-title">
+  <h2 id="ok-title"></h2>
+  <p id="ok-text"></p>
+  <form method="dialog"><button class="btn btn-main">Хорошо</button></form>
+</dialog>
+
+<!-- просмотр фото -->
+<dialog class="viewer" id="viewer" aria-label="Просмотр фото">
+  <button type="button" class="round viewer-close" aria-label="Закрыть"><svg><use href="#i-close"/></svg></button>
+  <img src="img/gallery-1.jpg" alt="">
+  <button type="button" class="round viewer-prev" aria-label="Предыдущее фото"><svg><use href="#i-prev"/></svg></button>
+  <p class="viewer-num" aria-live="polite"></p>
+  <button type="button" class="round viewer-next" aria-label="Следующее фото"><svg><use href="#i-next"/></svg></button>
+</dialog>
+
+<script src="script.js"></script>
+</body>
+</html>
